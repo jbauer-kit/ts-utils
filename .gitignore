@@ -1,0 +1,7 @@
+# jbauer-kit/ts-utils
+.idea/
+.env.*.local
+Thumbs.db
+build/
+node_modules/
+dist/
